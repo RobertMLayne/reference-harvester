@@ -1,3 +1,9 @@
 *.pdf filter=lfs diff=lfs merge=lfs -text
 *.xlsx filter=lfs diff=lfs merge=lfs -text
 *.zip filter=lfs diff=lfs merge=lfs -text
+
+# These three historical files still contain LFS pointers in Git.
+# Keep other CSV files under ordinary Git version control.
+"/docs/inputs/odp/2026-01-14/source/misc/data_dictionary_annualized_pvQ4_2025/data_dictionary_annualized_pvQ4_2025 - Data Update Notes.csv" filter=lfs diff=lfs merge=lfs -text
+"/docs/inputs/odp/2026-01-14/source/misc/data_dictionary_annualized_pvQ4_2025/data_dictionary_annualized_pvQ4_2025 - Patent tallies by Year.csv" filter=lfs diff=lfs merge=lfs -text
+"/docs/inputs/odp/2026-01-14/source/misc/data_dictionary_annualized_pvQ4_2025/data_dictionary_annualized_pvQ4_2025 - Variables.csv" filter=lfs diff=lfs merge=lfs -text
